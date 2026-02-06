@@ -1,0 +1,1 @@
+# nrf5340-fs-logging-uart-freeze-sample
